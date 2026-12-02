@@ -1,0 +1,12 @@
+Hello! I am learning C and C++ programming.
+
+I have completed topics like:
+- Functions
+- Arrays
+- Strings
+- Pointers
+- Structures
+- File Handlings
+- Dynamics Memory Allocation
+
+My goal is to become a Software Developer.
