@@ -20,8 +20,8 @@ This repository contains my C programming practice programs and learning project
 - hello world
 - Largest of two numbers
 ## Tools Used
-. C language 
-. Dev-C++ IDE
-. GitHub
+- C language 
+- Dev-C++ IDE
+- GitHub
 ## About Me
 Beginner Programmer | Learning C Programming | Exploring Software Development
